@@ -1,6 +1,6 @@
 # Ali Mithad Emre
 
-**Product Manager, mobile games** · Istanbul, Türkiye · [LinkedIn](https://www.linkedin.com/in/ali-emre-b588b527b)
+**Product Manager, mobile games** · Istanbul, Türkiye · [LinkedIn](https://www.linkedin.com/in/ali-mithad-emre-b588b527b)
 
 I work on puzzle games where product decisions meet player data: level balancing, A/B testing, live operations and monetization. I have a computer engineering background, so I also build playable prototypes to test an idea before it becomes a feature request.
 
